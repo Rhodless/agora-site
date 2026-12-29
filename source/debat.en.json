@@ -1,0 +1,394 @@
+{
+  "translated": {
+    "from": "fr",
+    "to": "en",
+    "byTheApp": false,
+    "sayOnTheSite": "Real debate, held in French, translated into English."
+  },
+  "id": "hI5MsH90VVvS",
+  "number": 3,
+  "title": "Should we close our café on Mondays?",
+  "state": "decided",
+  "answer": "Close on Mondays, once you have agreed with your employee and told your regulars.",
+  "decision": "Close on Mondays after an agreement with the employee and the regulars",
+  "createdAt": 1798474013294,
+  "updatedAt": 1798474256059,
+  "deletedAt": null,
+  "context": "Neighbourhood café, two partners, one employee. Mondays bring in €190 for 9 hours open, against €520 on other days. We have no day off together. A group of 12 regulars comes on Monday mornings.",
+  "decisionFrom": {
+    "debateId": "nrhOH090mjMJ",
+    "option": 0
+  },
+  "decidedAt": 1798474166249,
+  "debates": [
+    {
+      "id": "nrhOH090mjMJ",
+      "questionId": "hI5MsH90VVvS",
+      "text": "",
+      "agentIds": [
+        "sfQszinlzIlY",
+        "hNzsZKwTL35U",
+        "yhzW3IQ8BlAz"
+      ],
+      "skipped": [],
+      "rounds": 3,
+      "round": 3,
+      "status": "done",
+      "turns": [
+        {
+          "id": "imnFbSpkmCdy",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "sfQszinlzIlY",
+          "round": 1,
+          "kind": "first",
+          "status": "done",
+          "claim": "Close on Mondays: the day brings in too little to justify never having a day off together.",
+          "against": null,
+          "dropped": [],
+          "text": "Mondays make €190 in 9 hours, about €21 of takings an hour, before you have paid for supplies and for your employee. What is left is probably next to nothing, and you give up your only possible day together for it. The twelve regulars matter, but what they spend is already in that €190. Tell them ahead and offer them Tuesday. I would change my mind if they also came on other days and threatened to leave.",
+          "error": null,
+          "createdAt": 1798474013295,
+          "endedAt": 1798474020282
+        },
+        {
+          "id": "ZZgg8yxqpOuY",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "hNzsZKwTL35U",
+          "round": 1,
+          "kind": "first",
+          "status": "done",
+          "claim": "Close your café on Mondays as a one-month trial.",
+          "against": null,
+          "dropped": [],
+          "text": "You have no day off together. Mondays give you one back for €190 of takings in nine hours, against €520 on other days. Your twelve regulars could lose their weekly meeting. Tell them ahead and offer them another morning. I would reopen if, going by your till records and your bills, the drop in takings, once the savings from closing are deducted, put the café in trouble.",
+          "error": null,
+          "createdAt": 1798474013295,
+          "endedAt": 1798474023592
+        },
+        {
+          "id": "IElMkH3wAFe8",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "yhzW3IQ8BlAz",
+          "round": 1,
+          "kind": "first",
+          "status": "done",
+          "claim": "Close the café on Mondays so that you can rest together.",
+          "against": null,
+          "dropped": [],
+          "text": "You work nine hours for 190 euros against 520 euros on other days. Without rest together, it wears you out. You fear losing your twelve on Monday mornings, but regulars that loyal will come back another day if you tell them in advance. Keep Mondays only if their total cost in your accounts stays well under 190 euros.",
+          "error": null,
+          "createdAt": 1798474013295,
+          "endedAt": 1798474047235
+        },
+        {
+          "id": "mF8pbaxM0xeg",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "sfQszinlzIlY",
+          "round": 2,
+          "kind": "attack",
+          "status": "done",
+          "claim": null,
+          "against": {
+            "agentId": "hNzsZKwTL35U",
+            "quote": "once the savings from closing are deducted",
+            "why": "Your employee's wages do not go away: you cannot cut her hours without her agreement."
+          },
+          "dropped": [],
+          "text": "GPT counts on savings without saying which ones, and I made the same mistake when I spoke of your employee as a cost that vanishes. If she works on Mondays, her contract sets her hours and her pay. Closing does not remove them. A one-month trial can cost you €190 of takings every Monday without saving anything on her. Talk to her before you close: either she agrees to move her hours, or you keep her wages in the sum.",
+          "error": null,
+          "createdAt": 1798474047236,
+          "endedAt": 1798474064279
+        },
+        {
+          "id": "U8HzwDXJzTKV",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "hNzsZKwTL35U",
+          "round": 2,
+          "kind": "attack",
+          "status": "done",
+          "claim": null,
+          "against": {
+            "agentId": "yhzW3IQ8BlAz",
+            "quote": "Keep Mondays only if their total cost in your accounts stays well under 190 euros",
+            "why": "The total cost of a Monday can go over 190 euros while opening still helps to pay the rent."
+          },
+          "dropped": [],
+          "text": "If you pay the same rent when closed, Mondays still cover part of it as soon as their takings exceed the expenses you would avoid by closing. So you could lose money by following the threshold Muse gives. To decide, take away from the Monday takings the sales you would get back on another day and the savings from closing. Ask yourselves whether a day off together is worth the sum that is left.",
+          "error": null,
+          "createdAt": 1798474047236,
+          "endedAt": 1798474057558
+        },
+        {
+          "id": "NMo6sWUqCxC5",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "yhzW3IQ8BlAz",
+          "round": 2,
+          "kind": "attack",
+          "status": "done",
+          "claim": null,
+          "against": {
+            "agentId": "sfQszinlzIlY",
+            "quote": "what they spend is already in that €190",
+            "why": "Your twelve may also come on the other days, which you would lose with them."
+          },
+          "dropped": [],
+          "text": "Claude is right about the fatigue. It forgets your other days. You have twelve regulars on Monday mornings. Nothing says that they only come on that day. If they also have their coffee on other days, upsetting them can bring down your 520-euro days. Look at who comes back on other days before you decide. Close only if this group stays loyal once the closing is announced.",
+          "error": null,
+          "createdAt": 1798474047237,
+          "endedAt": 1798474090172
+        },
+        {
+          "id": "TbRcgYH2ciCH",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "sfQszinlzIlY",
+          "round": 3,
+          "kind": "last_word",
+          "status": "done",
+          "claim": "Close on Mondays, but first agree with your employee to move her hours to another day.",
+          "against": null,
+          "dropped": [
+            {
+              "what": "The idea that closing on Mondays removes the cost of the employee on that day",
+              "because": "Her contract sets her hours and her pay, and closing does not erase them without her agreement.",
+              "movedBy": null
+            }
+          ],
+          "text": "At worst, closing costs you €190 a Monday, minus the supplies you do not buy: that is the price of a day for the two of you, and it seems low to me. Muse asks for proof of loyalty before closing, which nobody can know ahead. Announce it, offer Tuesday, and reopen if your other days fall clearly below €520.",
+          "error": null,
+          "createdAt": 1798474090172,
+          "endedAt": 1798474105087
+        },
+        {
+          "id": "UiFEAL1ra41s",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "hNzsZKwTL35U",
+          "round": 3,
+          "kind": "last_word",
+          "status": "done",
+          "claim": "Close your café on Mondays as a one-month trial.",
+          "against": null,
+          "dropped": [],
+          "text": "Claude is right to keep the wages in the sum. The threshold Muse gives counts the rent, which you will pay in any case. Compare the takings of the whole week, to count the purchases that moved or were lost. Reopen if, after the real savings, the weekly loss threatens the payment of your bills.",
+          "error": null,
+          "createdAt": 1798474090173,
+          "endedAt": 1798474105155
+        },
+        {
+          "id": "AtAIWLxfQRco",
+          "debateId": "nrhOH090mjMJ",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "yhzW3IQ8BlAz",
+          "round": 3,
+          "kind": "last_word",
+          "status": "done",
+          "claim": "Close on Mondays to get a day off together back, after offering the twelve another morning.",
+          "against": null,
+          "dropped": [
+            {
+              "what": "Keep Mondays only if their total cost in your accounts stays well under 190 euros",
+              "because": "The rent is still due when closed, only the expenses you avoid count.",
+              "movedBy": "hNzsZKwTL35U"
+            },
+            {
+              "what": "Your twelve regulars will come back another day if you tell them in advance",
+              "because": "They may also come on other days, and could stop coming at all.",
+              "movedBy": null
+            }
+          ],
+          "text": "Your fatigue without a day together still makes me choose to close. GPT is right about the sum, I do not hold on to mine. You will lose almost all of the 190 euros, since your employee keeps her pay without an agreement. I dispute that the one-month trial GPT proposes is enough: you have to talk to her first and see your twelve again.",
+          "error": null,
+          "createdAt": 1798474090173,
+          "endedAt": 1798474128684
+        }
+      ],
+      "result": {
+        "agreement": "partly",
+        "answer": "Close on Mondays, once you have agreed with your employee and told your regulars.",
+        "why": "Mondays bring in €190 in 9 hours, about €21 an hour, and keep you from any rest together. Closing costs at most that €190 a week, since the rent and, without her agreement, the pay of your employee are still due.",
+        "changed": [
+          {
+            "agentId": "sfQszinlzIlY",
+            "before": "Close on Mondays: the day brings in too little to justify never having a day off together.",
+            "after": "Close on Mondays, but first agree with your employee to move her hours to another day.",
+            "dropped": [
+              {
+                "what": "The idea that closing on Mondays removes the cost of the employee on that day",
+                "because": "Her contract sets her hours and her pay, and closing does not erase them without her agreement.",
+                "movedBy": null
+              }
+            ]
+          },
+          {
+            "agentId": "yhzW3IQ8BlAz",
+            "before": "Close the café on Mondays so that you can rest together.",
+            "after": "Close on Mondays to get a day off together back, after offering the twelve another morning.",
+            "dropped": [
+              {
+                "what": "Keep Mondays only if their total cost in your accounts stays well under 190 euros",
+                "because": "The rent is still due when closed, only the expenses you avoid count.",
+                "movedBy": "hNzsZKwTL35U"
+              },
+              {
+                "what": "Your twelve regulars will come back another day if you tell them in advance",
+                "because": "They may also come on other days, and could stop coming at all.",
+                "movedBy": null
+              }
+            ]
+          }
+        ],
+        "options": [
+          {
+            "title": "Close on Mondays after an agreement with the employee and the regulars",
+            "detail": "You first agree with your employee to move her Monday hours. Then you offer the twelve regulars another morning. You reopen if the other days drop clearly.",
+            "stands": [
+              {
+                "agentId": "sfQszinlzIlY",
+                "stand": "for",
+                "reason": "Losing at most €190 a Monday is a low price for a day together."
+              },
+              {
+                "agentId": "hNzsZKwTL35U",
+                "stand": "unsure",
+                "reason": "It is willing to close, but as a trial first, judged on the whole week."
+              },
+              {
+                "agentId": "yhzW3IQ8BlAz",
+                "stand": "for",
+                "reason": "The fatigue without a day together justifies closing, once the employee and the regulars have been consulted."
+              }
+            ]
+          },
+          {
+            "title": "Close on Mondays as a one-month trial",
+            "detail": "You close for four Mondays, then compare the takings of the whole week with those from before. You reopen if the loss, after the expenses really avoided, threatens the payment of your bills.",
+            "stands": [
+              {
+                "agentId": "sfQszinlzIlY",
+                "stand": "unsure",
+                "reason": "A trial can cost €190 a Monday without saving anything on the employee."
+              },
+              {
+                "agentId": "hNzsZKwTL35U",
+                "stand": "for",
+                "reason": "A month shows, over the whole week, whether sales move or are lost."
+              },
+              {
+                "agentId": "yhzW3IQ8BlAz",
+                "stand": "against",
+                "reason": "A one-month trial is not enough without talking to the employee and the regulars first."
+              }
+            ]
+          },
+          {
+            "title": "Keep the café open on Mondays",
+            "detail": "You go on as today. You keep the €190 of Mondays and the meeting of the twelve regulars, but you still have no day off together.",
+            "stands": [
+              {
+                "agentId": "sfQszinlzIlY",
+                "stand": "against",
+                "reason": "About €21 of takings an hour is not worth giving up the only possible day off together."
+              },
+              {
+                "agentId": "hNzsZKwTL35U",
+                "stand": "against",
+                "reason": "Mondays bring in too little compared with a day off together."
+              },
+              {
+                "agentId": "yhzW3IQ8BlAz",
+                "stand": "against",
+                "reason": "Working without any rest together wears out both partners."
+              }
+            ]
+          }
+        ],
+        "disagreements": [
+          {
+            "about": "A one-month trial, or a closing prepared beforehand",
+            "sides": [
+              {
+                "agentIds": [
+                  "hNzsZKwTL35U"
+                ],
+                "view": "Close for a one-month trial, then decide from the takings of the whole week."
+              },
+              {
+                "agentIds": [
+                  "sfQszinlzIlY",
+                  "yhzW3IQ8BlAz"
+                ],
+                "view": "First agree with the employee and talk to the twelve regulars, then close."
+              }
+            ]
+          },
+          {
+            "about": "Reopen if the other days drop, or if the bills are at risk",
+            "sides": [
+              {
+                "agentIds": [
+                  "sfQszinlzIlY"
+                ],
+                "view": "Reopen as soon as the other days fall clearly below €520 of takings."
+              },
+              {
+                "agentIds": [
+                  "hNzsZKwTL35U"
+                ],
+                "view": "Reopen only if the loss of the week threatens the payment of the bills."
+              }
+            ]
+          }
+        ],
+        "check": [
+          "Ask your employee whether she agrees to move her Monday hours, and read her contract again.",
+          "Ask the twelve regulars whether they also come on other days, and whether they would come on another morning.",
+          "Work out, from your till records and your bills, what Mondays leave once you take away the expenses avoided by closing."
+        ]
+      },
+      "error": null,
+      "createdAt": 1798474013294,
+      "endedAt": 1798474151983
+    },
+    {
+      "id": "91Bmo8DfXdtI",
+      "questionId": "hI5MsH90VVvS",
+      "text": "What if we only opened in the morning?",
+      "agentIds": [
+        "sfQszinlzIlY"
+      ],
+      "skipped": [],
+      "rounds": 1,
+      "round": 1,
+      "status": "done",
+      "turns": [
+        {
+          "id": "SAVTndQO3AAy",
+          "debateId": "91Bmo8DfXdtI",
+          "questionId": "hI5MsH90VVvS",
+          "agentId": "sfQszinlzIlY",
+          "round": 1,
+          "kind": "answer",
+          "status": "done",
+          "claim": "Open on Monday mornings only if your employee can run the café alone, otherwise close all day.",
+          "against": null,
+          "dropped": [],
+          "text": "If one of you works that morning, you only gain an afternoon together, not a day. That is no longer the rest you were looking for.\n\nIf your employee opens alone, everything falls into place at once. You have your whole Monday together, she keeps her hours and her pay without any change to her contract, and the twelve regulars keep their meeting.\n\nTalk to her first: she has to want it, and to know how to open, take payments and close without you. Also look in your till records at how much of the €190 comes in before noon. If it is most of it, you lose almost nothing.",
+          "error": null,
+          "createdAt": 1798474245695,
+          "endedAt": 1798474256059
+        }
+      ],
+      "result": null,
+      "error": null,
+      "createdAt": 1798474245694,
+      "endedAt": 1798474256059
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sfQszinlzIlY": {
+    "name": "Claude",
+    "vendor": "anthropic"
+  },
+  "hNzsZKwTL35U": {
+    "name": "GPT",
+    "vendor": "openai"
+  },
+  "yhzW3IQ8BlAz": {
+    "name": "Muse",
+    "vendor": "meta"
+  }
+}
